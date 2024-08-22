@@ -22,7 +22,7 @@
 
 ## How to embed the map
 
-examples below are for staging, change URL accordingly for production
+(Examples below are for staging, change URL accordingly for production)
 
 - Add stylesheet
 
@@ -48,4 +48,8 @@ data-locale="de" <-- locale, subject to change when i18n is finished
 ></div>
 ```
 
+### example embeds for reference:
+- https://ernte-teilen.org/karte/#/
+- https://www.solawi.ch/vernetzungsplattform/#/
+- https://www.solidarische-landwirtschaft.org/solawis-finden/karte/#/
 
