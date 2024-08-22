@@ -20,7 +20,7 @@
 | API           | api.ernte-teilen.org          |	
 
 
-## How to embed the map
+# How to embed the map
 
 (Examples below are for staging, change URL accordingly for production)
 
@@ -48,7 +48,7 @@ data-locale="de" <-- locale, subject to change when i18n is finished
 ></div>
 ```
 
-### example embeds for reference:
+## Example embeds for reference:
 - https://ernte-teilen.org/karte/#/
 - https://www.solawi.ch/vernetzungsplattform/#/
 - https://www.solidarische-landwirtschaft.org/solawis-finden/karte/#/
