@@ -3,6 +3,11 @@
 - Map Application https://github.com/teikei/teikei 
 - Ernte Teilen Website https://github.com/teikei/ernte-teilen.org
 
+## Contribute
+
+- create feature branch from preview branch
+- create pull request for preview branch
+
 # Stages
 
 ## Staging
